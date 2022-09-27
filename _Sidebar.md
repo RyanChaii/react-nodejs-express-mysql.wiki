@@ -1,10 +1,12 @@
 # Assignment 1
 
-### [Personal](https://github.com/RyanChaii/STE_bootcamp_19092022/wiki/Assignment-1-Persona)
+### [Persona](https://github.com/RyanChaii/STE_bootcamp_19092022/wiki/Assignment-1-Persona)
 
-### User Story
+### [Fish Bone](https://github.com/RyanChaii/STE_bootcamp_19092022/wiki/Fish-Bone-Planning)
 
-### Functions
+### [Functions & Requirements](https://github.com/RyanChaii/STE_bootcamp_19092022/wiki/Functions-&-Requirements)
+
+### [Question & Answer](https://github.com/RyanChaii/STE_bootcamp_19092022/wiki/Assignment-1-Q-&-A)
 
 # Assignment 2
 

@@ -6,6 +6,8 @@
 
 ### [Functions & Requirements](https://github.com/RyanChaii/STE_bootcamp_19092022/wiki/Functions-&-Requirements)
 
+### [ERD Diagram](https://github.com/RyanChaii/STE_bootcamp_19092022/wiki/Assignment-1-ERD-Diagram)
+
 ### [Question & Answer](https://github.com/RyanChaii/STE_bootcamp_19092022/wiki/Assignment-1-Q-&-A)
 
 # Assignment 2

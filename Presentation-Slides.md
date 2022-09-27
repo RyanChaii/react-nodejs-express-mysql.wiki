@@ -1,9 +1,9 @@
-* Ee Loon
+### Ee Loon
 
-* Helen Tan
+### Helen Tan
 
-* Ru Hui
+### Ru Hui
 
-* Jia Cheng Ng
+### Jia Cheng Ng
 
-* Ryan Chai
+### Ryan Chai

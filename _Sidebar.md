@@ -1,6 +1,6 @@
 # Assignment 1
 
-### Persona
+### [Personal](https://github.com/RyanChaii/STE_bootcamp_19092022/wiki/Assignment-1-Persona)
 
 ### User Story
 

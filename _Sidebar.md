@@ -1,12 +1,10 @@
 # Assignment 1
 
-## Documentation
-
 ### Persona
 
 ### User Story
 
-## Functions
+### Functions
 
 # Assignment 2
 

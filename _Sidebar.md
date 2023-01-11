@@ -1,6 +1,6 @@
-# Assignment 1
+# Planning
 
-### [Persona](https://github.com/RyanChaii/STE_bootcamp_19092022/wiki/Assignment-1-Persona)
+### [Project Planning & Collaboration](https://miro.com/app/board/uXjVPRP9YCY=/?share_link_id=121316223595)
 
 ### [Fish Bone](https://github.com/RyanChaii/STE_bootcamp_19092022/wiki/Fish-Bone-Planning)
 

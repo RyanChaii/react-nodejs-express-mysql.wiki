@@ -4,6 +4,8 @@
 
 * ### [N-Tier Architecture](https://drive.google.com/file/d/1PadiRC8JHsdhXWv4gMTisceCR2EyIAn4/view?usp=sharing)
 
+* ### [Modules Required](https://drive.google.com/file/d/1HM2iRDppnSEvI7st9uMTKIFrOVBw7w3a/view?usp=sharing)
+
 * ### [Documentation & Collaboration](https://miro.com/app/board/uXjVPRP9YCY=/?share_link_id=121316223595)
 
 * ### [Tools & Installation](https://github.com/RyanChaii/STE_bootcamp_19092022/wiki/Tools-&-Installation)

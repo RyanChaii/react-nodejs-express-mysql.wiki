@@ -11,9 +11,3 @@
 ### [Question & Answer](https://github.com/RyanChaii/STE_bootcamp_19092022/wiki/Assignment-1-Q-&-A)
 
 ### [Presentation Slides](https://github.com/RyanChaii/STE_bootcamp_19092022/wiki/Assignment-1-Presentation-Slides)
-
-# Assignment 2
-
-# Assignment 3
-
-# Assignment 4

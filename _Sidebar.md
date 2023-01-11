@@ -1,9 +1,12 @@
 # Key Project Information
 
-### [Project Specification](https://drive.google.com/file/d/1TmeP6gFmbJScXWn-s6EMAn-XzdmGrvOr/view?usp=sharing)
+* ### [Project Specification](https://drive.google.com/file/d/1TmeP6gFmbJScXWn-s6EMAn-XzdmGrvOr/view?usp=sharing)
 
-### [Documentation & Collaboration](https://miro.com/app/board/uXjVPRP9YCY=/?share_link_id=121316223595)
+* ### [N-Tier Architecture](https://drive.google.com/file/d/1PadiRC8JHsdhXWv4gMTisceCR2EyIAn4/view?usp=sharing)
 
-### [Tools & Installation](https://github.com/RyanChaii/STE_bootcamp_19092022/wiki/Tools-&-Installation)
+* ### [Documentation & Collaboration](https://miro.com/app/board/uXjVPRP9YCY=/?share_link_id=121316223595)
 
-### [Containerizing the APIs (Slides)](https://docs.google.com/presentation/d/18UM2sUFTrNrJZfT4bWWgXCC-c658K-FS1NLKLR8LQ0Q/edit?usp=sharing)
+* ### [Tools & Installation](https://github.com/RyanChaii/STE_bootcamp_19092022/wiki/Tools-&-Installation)
+
+* ### [Containerizing the APIs (Slides)](https://docs.google.com/presentation/d/18UM2sUFTrNrJZfT4bWWgXCC-c658K-FS1NLKLR8LQ0Q/edit?usp=sharing)
+
